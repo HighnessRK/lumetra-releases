@@ -2,6 +2,26 @@
   "schema": 1,
   "releases": [
     {
+      "version": "1.1.1",
+      "code": 3,
+      "notes": [
+        {
+          "tag": "fix",
+          "text": "修复 Gitee 更新索引跳转后无法读取的问题。"
+        },
+        {
+          "tag": "optimize",
+          "text": "GitHub 更新源改用官方内容接口检查版本，减少对 raw 文件域名的依赖。"
+        }
+      ],
+      "apk": {
+        "size": 20178859,
+        "sha256": "fd782221986821a1ed44b7cc9aecc75db92c6caaa83754ce6e8e613075fa7674",
+        "gitee": "https://gitee.com/api/v5/repos/highnesssrk/lumetra-releases/releases/1503146/attach_files/4311804/download",
+        "github": "https://github.com/HighnessRK/lumetra-releases/releases/download/V1.1.1/Lumetra-V1.1.1-arm64.apk"
+      }
+    },
+    {
       "version": "1.1.0",
       "code": 2,
       "notes": [
@@ -25,6 +45,7 @@
       "apk": {
         "size": 20178751,
         "sha256": "925a7ab15ff311da454c59baa1400e861bd6f566d3fdd24f7e94915d443522a9",
+        "gitee": "https://gitee.com/api/v5/repos/highnesssrk/lumetra-releases/releases/1503133/attach_files/4311767/download",
         "github": "https://github.com/HighnessRK/lumetra-releases/releases/download/V1.1.0/Lumetra-V1.1.0-arm64.apk"
       }
     },
@@ -56,6 +77,7 @@
       "apk": {
         "size": 19701640,
         "sha256": "6b289a0e37d0df05975d628b023ab7d8fdc427b7360004082c3dfca9b145e2ec",
+        "gitee": "https://gitee.com/api/v5/repos/highnesssrk/lumetra-releases/releases/1503132/attach_files/4311765/download",
         "github": "https://github.com/HighnessRK/lumetra-releases/releases/download/V1.0.0/Lumetra-V1.0.0-arm64.apk"
       }
     }
