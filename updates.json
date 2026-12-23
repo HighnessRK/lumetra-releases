@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "version": "1.1.0",
+      "code": 2,
+      "notes": [
+        {
+          "tag": "new",
+          "text": "支持自动和手动检查应用更新，默认使用 Gitee，可切换到 GitHub。"
+        },
+        {
+          "tag": "new",
+          "text": "更新弹窗显示版本日志、安装包大小和下载进度。关闭弹窗后可回到设置查看进度或安装已下载的包。"
+        },
+        {
+          "tag": "new",
+          "text": "在应用更新页查看历代版本日志，每条改动按新增、修复或优化分类。"
+        },
+        {
+          "tag": "fix",
+          "text": "修正设置页「恢复默认设置」的文字对齐。"
+        }
+      ],
+      "apk": {
+        "size": 20178751,
+        "sha256": "925a7ab15ff311da454c59baa1400e861bd6f566d3fdd24f7e94915d443522a9",
+        "github": "https://github.com/HighnessRK/lumetra-releases/releases/download/V1.1.0/Lumetra-V1.1.0-arm64.apk"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "code": 1,
+      "notes": [
+        {
+          "tag": "new",
+          "text": "使用 ARCore 测量两点间的直线距离。显示 Raw Depth 支持状态，支持同平面测量和同面补偿。"
+        },
+        {
+          "tag": "new",
+          "text": "支持定格画面、放大选点、撤销和清空。自动吸附可选，默认关闭。"
+        },
+        {
+          "tag": "new",
+          "text": "提供屏幕尺和手动记录。测量历史保存在本机，可复制、删除或清空。"
+        },
+        {
+          "tag": "new",
+          "text": "提供青音磨砂和晶透折射两种玻璃风格，可调整主题、强调色、通透度、对比度、单位、动效和触感。"
+        },
+        {
+          "tag": "optimize",
+          "text": "布局适配手机、平板、折叠屏及横竖屏。放点键与底栏齐平，从设置返回测量时渐显相机画面。"
+        }
+      ],
+      "apk": {
+        "size": 19701640,
+        "sha256": "6b289a0e37d0df05975d628b023ab7d8fdc427b7360004082c3dfca9b145e2ec",
+        "github": "https://github.com/HighnessRK/lumetra-releases/releases/download/V1.0.0/Lumetra-V1.0.0-arm64.apk"
+      }
+    }
+  ]
+}
