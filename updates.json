@@ -2,6 +2,34 @@
   "schema": 1,
   "releases": [
     {
+      "version": "1.1.2",
+      "code": 4,
+      "notes": [
+        {
+          "tag": "new",
+          "text": "新增 AR 面积：在同一平面按顺序标记边界，闭合后计算面积并保存到记录。支持凹多边形、撤销顶点和平方单位。"
+        },
+        {
+          "tag": "new",
+          "text": "新增照片计数：可拍照或从相册导入，在本机识别并编号圆形管口，支持缩放照片和手动增删标记。"
+        },
+        {
+          "tag": "optimize",
+          "text": "手机横屏取景时隐藏状态栏并上移顶部工具，保留系统手势区。底栏适配五个入口，选点按钮继续与底栏齐平。"
+        },
+        {
+          "tag": "optimize",
+          "text": "长度与面积共用 AR 相机，照片识别在后台运行；计数页面随横竖屏重新布局。"
+        }
+      ],
+      "apk": {
+        "size": 44589882,
+        "sha256": "29c54de1aaaba5629cd2b7195847cf11e496b596a030ca8826bbfeb53952a9fd",
+        "gitee": "https://gitee.com/api/v5/repos/highnesssrk/lumetra-releases/releases/1503378/attach_files/4312430/download",
+        "github": "https://github.com/HighnessRK/lumetra-releases/releases/download/V1.1.2/Lumetra-V1.1.2-arm64.apk"
+      }
+    },
+    {
       "version": "1.1.1",
       "code": 3,
       "notes": [
