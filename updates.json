@@ -2,6 +2,38 @@
   "schema": 1,
   "releases": [
     {
+      "version": "1.1.5",
+      "code": 7,
+      "notes": [
+        {
+          "tag": "optimize",
+          "text": "设置页改为分级导航。一级页面只显示设置分类，具体开关、选项和恢复操作统一放入二级详情页。"
+        },
+        {
+          "tag": "optimize",
+          "text": "新增宽屏双栏布局和竖屏单栏布局。平板、手机、折叠屏在切换设置分类时保持一致的层级和返回路径。"
+        },
+        {
+          "tag": "optimize",
+          "text": "重组个性化设置。外观与玻璃、显示与可读性、测量偏好、动效与触感、应用更新和关于量域分别管理，减少一级页面的信息密度。"
+        },
+        {
+          "tag": "fix",
+          "text": "修正设置页分类标题、显示单位、恢复默认设置和更新入口在不同屏幕比例下的对齐与可点击区域。"
+        },
+        {
+          "tag": "optimize",
+          "text": "设置页采用统一的澎湃 OS 风格卡片、图标色块、层级标题和页面过渡，长列表只在详情页滚动。"
+        }
+      ],
+      "apk": {
+        "size": 44641222,
+        "sha256": "276423688358d2c87aaf9c58f5463bddaeba6d49d694511e035879c4a0fd8a28",
+        "gitee": "https://gitee.com/api/v5/repos/highnesssrk/lumetra-releases/releases/1511660/attach_files/4343878/download",
+        "github": "https://github.com/HighnessRK/lumetra-releases/releases/download/V1.1.5/Lumetra-V1.1.5-arm64.apk"
+      }
+    },
+    {
       "version": "1.1.4",
       "code": 6,
       "notes": [
